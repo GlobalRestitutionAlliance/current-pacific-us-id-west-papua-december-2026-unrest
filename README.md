@@ -14,7 +14,7 @@ On **2026-12-01**, a Papuan student dormitory at Halu Oleo University in **Kenda
 
 ## Status
 
-**PENDING_LEGAL_REVIEW - SCAFFOLD, ZERO CAPTURES.** Citation index: **0 rows** (`03_Evidentiary_Exhibits/CITATION_INDEX.csv`; reserved prefix **ID-WP-0001..**). Pipeline queue: **30 rows** (`pipeline/current_events_west_papua_2026.csv`, all `MISSING_NEEDS_SOURCE_URL`, ordered). Knowledge base: **118 claim IDs** (CTX/TL/CAS/SEC/INT/FM/FR/IL/RU/OT series), all tagged `[U]` user-reported/unverified or `[A]` allegation, indexed in `00_Master_Knowledge_Base/claim_register.md`. **Nothing here is `VERIFIED`** - that requires a local hashed source artifact + human/legal sign-off per `GOVERNANCE.md`.
+**PENDING_LEGAL_REVIEW - SCAFFOLD, ZERO CAPTURES.** Citation index: **0 rows** (`03_Evidentiary_Exhibits/CITATION_INDEX.csv`; reserved prefix **ID-WP-0001..**). Pipeline queue: **38 rows** (21 core + 17 contributed December 2026 leads, `WP-LEAD-0008/0033/0059..0073`; `pipeline/current_events_west_papua_2026.csv`). Knowledge base: **118 claim IDs** (CTX/TL/CAS/SEC/INT/FM/FR/IL/RU/OT series), all tagged `[U]` user-reported/unverified or `[A]` allegation, indexed in `00_Master_Knowledge_Base/claim_register.md`. **Nothing here is `VERIFIED`** - that requires a local hashed source artifact + human/legal sign-off per `GOVERNANCE.md`.
 
 ### Claim-tag legend (maps to GRA verification protocol)
 
@@ -43,7 +43,7 @@ README.md                              this file
 06_Trial_and_Appellate_Prep/           merits-prep workspace (no forum selected yet)
 07_Enforcement_and_Restitution/        enforcement planning (contingent)
 99_Archives_and_Manifests/             archives
-pipeline/                              source/capture queue (30 rows; statuses per current-events workflow)
+pipeline/                              source/capture queue (38 rows: 21 core + 17 contributed December 2026 leads)
 VERIFICATION_KEYS/sha256_manifest.txt  repo-wide file hash manifest
 Master_Chain_of_Custody_Log.md         custody log (captures; honest statuses - no "Verified Authenticated" claims)
 GOVERNANCE.md / LICENSE.md / CONTRIBUTING.md / SECURITY.md
@@ -71,6 +71,6 @@ Adaptation notes vs. the Middletown twin: this is a **conflict/human-rights/corp
 
 ## Next actions
 
-1. Execute the pipeline queue in order: event-core tolls/trigger (Polri, AFP/Guardian, arrest coverage) → actor registers (Amnesty Security Lab 2024; Queen Mary/Tangguh 2025; Banti wreckage 2020; Freeport MoU/mud-rush/FCPA; Oksibil/Biak; Kiwirok/Krušik) → background (HRW 2006; Act of Free Choice records; Wamena 2019).
+1. Prioritize the 17 contributed December 2026 leads (WP-LEAD-0008/0033/0059..0073, QUEUED at the tail of the pipeline; they cover the event core incl. Jakarta UN-office protest transcripts) and the core rows: event-core tolls/trigger (Polri, AFP/Guardian, arrest coverage) → actor registers (Amnesty Security Lab 2024; Queen Mary/Tangguh 2025; Banti wreckage 2020; Freeport MoU/mud-rush/FCPA; Oksibil/Biak; Kiwirok/Krušik) → background (HRW 2006; Act of Free Choice records; Wamena 2019).
 2. For each capture: save artifact → SHA-256 + bytes → `ID-WP-00XX` row in `CITATION_INDEX.csv` (`PENDING_LEGAL_REVIEW` + `NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT`) → update `pipeline/`, `Master_Chain_of_Custody_Log.md`, and `VERIFICATION_KEYS/sha256_manifest.txt` → flip claim tags in `claim_register.md` only on sign-off.
 3. Legal-review the reconciliation flags; select vectors in `vector_matrix.csv` with counsel.
