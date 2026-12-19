@@ -141,6 +141,6 @@ current-pacific-ru-id-west-papua-arms-exports-biak
 | --- | --- | --- |
 | OT-01..03 | UK: Tangguh/BP + UK arms/training - **MIGRATED** to `current-pacific-gb-id-west-papua-bp-tangguh-arms` | U | | OT-04..05 | Serbia: Krusik/Kiwirok - **MIGRATED** to `current-pacific-rs-id-west-papua-krusik-mortars` | U | | OT-06 | DE/BE/CH hardware - **MIGRATED** (DE/BE/CH sibling repos; see `actors/other_actors.md` pointer blocks) | U |
 | OT-07 | Dutch colonial handover legacy | U |
-| OT-08 | Panguna/Bougainville: Rio Tinto, river pollution, decade-long civil war — **PNG theater** | U |
-| OT-09 | Dec 2026: Bougainville independence "non-negotiable" — **PNG theater** | U |
-| OT-10 | Ok Tedi legacy damage; Porgera disputes — **PNG theater** | U |
+| OT-08 | Panguna/Bougainville: Rio Tinto, river pollution, decade-long civil war — **Bougainville theater, distinct polity (not PNG)** | U |
+| OT-09 | Dec 2026: Bougainville independence "non-negotiable" — **Bougainville theater, distinct polity (not PNG)** | U |
+| OT-10 | Ok Tedi legacy damage; Porgera disputes — **PNG proper (not Bougainville)** | U |

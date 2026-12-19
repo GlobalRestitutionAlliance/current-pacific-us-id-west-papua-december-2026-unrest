@@ -1,6 +1,6 @@
 # Actor Register — Other European & Foreign Complicity ("Etc.")
 
-> **Repo split (owner directive 2026-12-18):** UK/Serbia/DE/BE/CH portions migrated 2026-12-18 to dedicated sibling repos (pointer blocks below). Remaining in this repo: OT-07 (Dutch colonial legacy) and PNG-theater items OT-08..10 (Bougainville/Panguna; Ok Tedi; Porgera) - **home pending owner decision** (no AU/GB key in the approved per-nation set; options: dedicated PNG-theater repo or Track-A cross-reference to `pacific-us-pg-papua-new-guinea-master-litigation`). Claim IDs are stable across the split.
+> **Repo split (owner directive 2026-12-18):** UK/Serbia/DE/BE/CH portions migrated 2026-12-18 to dedicated sibling repos (pointer blocks below). Remaining in this repo: OT-07 (Dutch colonial legacy) **OT-08/09 Bougainville theater (Bougainville treated as a distinct, self-determining polity - not PNG-internal)** and OT-10 (Ok Tedi/Porgera, PNG proper) - **home pending owner decision** (options: dedicated Bougainville repo vs. US-repo retention; never treat Bougainville as PNG territory). Claim IDs are stable across the split.
 
 West Papua's militarization and resource extraction involve a broader web of European and
 Western actors (per source material). Also includes PNG's own post-colonial extractive
@@ -40,18 +40,18 @@ current-pacific-ch-id-west-papua-small-arms
 
 ---
 
-## PNG-internal extractive conflicts (distinct theater — independent Papua New Guinea)
+## Bougainville theater (distinct, self-determining polity) + PNG-proper extractive conflicts
 
-> **Home pending owner decision (2026-12-18):** these PNG-theater claims remain in the US repo until the owner selects a home (dedicated PNG repo vs. Track-A cross-reference). They must never be conflated with West Papua items.
+> **Owner directive (2026-12-18):** respect Bougainville's independence aspiration - treat Bougainville as a distinct polity, **never as PNG-internal territory**. OT-08/09 remain in the US repo until the owner selects a home. OT-10 is PNG-proper. All stay separate from West Papua items.
 
 While distinct from Indonesian military occupation in West Papua, independent PNG has
 endured its own severe post-colonial extractive crises:
 
-- **OT-08** `[U]` **Anglo-Australian Rio Tinto's Panguna copper mine** on **Bougainville**
+- **OT-08** `[U]` **Bougainville theater (independent polity):** Anglo-Australian Rio Tinto's **Panguna copper mine** on **Bougainville**
   caused catastrophic river pollution and sparked a **decade-long civil war**.
 - **OT-09** `[U]` **December 2026:** Bougainville leaders reaffirmed that independence from
   PNG is **"non-negotiable."**
-- **OT-10** `[U]` Legacy environmental damage at **Ok Tedi**; human-rights disputes around
+- **OT-10** `[U]` **PNG proper (not Bougainville):** legacy environmental damage at **Ok Tedi**; human-rights disputes around
   **Porgera**.
 
 ## Evidence slots
@@ -59,4 +59,4 @@ endured its own severe post-colonial extractive crises:
 | Claim | Evidence (EX-###) | Notes |
 | --- | --- | --- |
 | OT-01..06 | — | MIGRATED to GB/RS/DE/BE/CH sibling repos (see pointer blocks above) |
-| OT-08/09 | — | Bougainville declarations Dec 2026 |
+| OT-08/09 | — | Bougainville declarations Dec 2026 (Bougainville theater, distinct polity) |
