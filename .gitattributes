@@ -1,0 +1,15 @@
+# Normalize line endings to LF across Windows, Linux, and macOS
+* text=auto eol=lf
+
+# EVIDENCE INTEGRITY: captured artifacts keep their exact downloaded bytes (no conversion)
+03_Evidentiary_Exhibits/Immutable_Ledger/** binary
+
+# Explicit binary files that must not undergo line-ending conversion
+*.docx binary
+*.pdf binary
+*.zip binary
+*.mp4 binary
+*.xlsx binary
+*.png binary
+*.jpg binary
+

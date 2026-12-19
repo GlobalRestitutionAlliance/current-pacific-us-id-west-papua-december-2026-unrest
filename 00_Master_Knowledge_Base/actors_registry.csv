@@ -1,0 +1,58 @@
+actor_id,name,role_org,role_in_event,source_citations,verification_note
+A-01,Prabowo Subianto,President of Indonesia,Ordered military/police security restoration; condolences for unrest (TL-08),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-02,Indonesian National Police (Polri),State law-enforcement,Recorded toll (62 dead/69 injured as of 2026-12-04); conducted Amban shootings; sweeps and arrests (TL-09/11; SEC-04/05),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-03,TNI XVII/Cenderawasih Military Regional Command,Indonesian National Armed Forces,13751 troops on standby across 16 regencies/cities (SEC-02),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-04,Indonesian Navy (Marine Corps),State military,Five Marine battalions announced for deployment (SEC-03),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-05,Mobile Brigade (Brimob),National police unit,Street clashes in Timika/Mimika and Sorong (CAS-09),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-06,BIN (State Intelligence Agency),Indonesian intelligence,Questioned re: Krusik mortar use at Kiwirok Oct 2021 (OT-05),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-07,First Sergeant Deni Sismawan,TNI,Reported killed (hacked to death) in Wamena (CAS-05),,USER-REPORTED/UNVERIFIED - victim; public-record identifier only
+A-08,Adjunct Commissioner Freddy Simatauw,Polri,Died in Jayapura rescuing fire victims (CAS-06),,USER-REPORTED/UNVERIFIED - victim; public-record identifier only
+A-09,Osea Satu Boma,Alleged TPNPB commander,Reported killed by TNI in firefight Dec 2; TPNPB disputes identification (TL-07),,USER-REPORTED/UNVERIFIED - CONTESTED identity/status
+A-10,Sebby Sambom,TPNPB spokesperson,Stated he defends attacks on migrants as Kendari retaliation (SEC-08) [A],,USER-REPORTED/UNVERIFIED - named-party position; allegation tag
+A-11,TPNPB (West Papua National Liberation Army),Armed separatist organization,Conflicting signals: denied urban arson involvement; defended migrant attacks; claimed 4 Wamena firefight dead were civilians; claimed weapons from Oksibil wreckage (SEC-06..08; TL-07; RU-04) [A],,USER-REPORTED/UNVERIFIED - allegations on both sides
+A-12,Benny Wenda,ULMWP interim president,Condemned Kendari attack; framed troop deployment as occupation pretext (Port Vila) (INT-03/04) [A],,USER-REPORTED/UNVERIFIED - named-party position
+A-13,Menase Tabuni,ULMWP executive president,Co-condemned Kendari attack as systemic racism/brutality (INT-03) [A],,USER-REPORTED/UNVERIFIED - named-party position
+A-14,Victor Yeimo,Papuan civilian activist,Urged Papuans not to meet violence with violence (SEC-09),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-15,ULMWP (United Liberation Movement for West Papua),Political movement,12 delegates detained at Bali airport late Nov 2026; Port Vila meeting (CTX-10; INT-02),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-16,Joe Natuman,Vanuatu former PM / MSG special envoy,Urged MSG to strip Indonesia associate membership; grant ULMWP full membership (INT-01),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-17,James Bhagwan,Pacific Conference of Churches (General Secretary),Demanded urgent independent investigation into YLBHI police-complicity allegations (INT-05) [A],,USER-REPORTED/UNVERIFIED - no captured source yet
+A-18,Muhammad Isnur,YLBHI (Indonesian Legal Aid Foundation) chairman,Condemned Kendari crackdown as Art 28E(3) violation (INT-09) [A],,USER-REPORTED/UNVERIFIED - no captured source yet
+A-19,Human Rights Watch,International NGO,2026-12-17 statement: end excessive force; credible investigations; press access (TL-20; INT-07); 2006 Freeport security-payments study (FM-02),,USER-REPORTED/UNVERIFIED - report not yet captured
+A-20,Amnesty International,International NGO,Urged de-escalation and dialogue (INT-08); Security Lab "A Web of Surveillance" May 2024 re Indonesian surveillance buys (IL-07..10),,USER-REPORTED/UNVERIFIED - report not yet captured
+A-21,Christian Solidarity International,NGO,Warned of acute hunger for displaced families in Wamena (TL-18; CAS-13),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-22,YLBHI (Indonesian Legal Aid Foundation),Domestic legal-aid NGO,Alleged police complicity/negligence in Kendari (denied by police) (TL-03; INT-05/09) [A],,USER-REPORTED/UNVERIFIED - contested allegation
+A-23,Melanesian Spearhead Group (MSG),Regional organization,Associate-membership question for Indonesia raised post-unrest (INT-01),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-24,OHCHR (UN High Commissioner for Human Rights),UN body,Long-blocked access to West Papua pressed by solidarity groups (INT-06),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-25,Papua Student Alliance (AMP),Student organization,Kendari demonstration organizer Dec 1 (TL-02),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-26,Olla Kambuay (account holder; name not given in source),Social media user,Arrested 2026-12-06; confessed fabricating 18-deaths rumor (TL-14; SEC-04),,USER-REPORTED/UNVERIFIED - handle only; no private data to be added
+A-27,PTN (PLN - State Electricity Company),State utility,Wamena office burned Dec 2 causing power/telecom/internet blackout (TL-06),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-28,Freeport-McMoRan,US mining corporation (Phoenix AZ HQ),Parent of PTFI; 48.76% stake; Feb 2026 life-of-resource MoU; Sept 2025 mud rush; DOJ FCPA probe re PT Smelting (FM series),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-29,PT Freeport Indonesia (PTFI),Operating company (Grasberg),Grasberg copper-gold complex; security-payment allegations through 2004 (~$60M per HRW 2006); tailings displacement (FM-01..06),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-30,MIND ID (Inalum),Indonesian state holding,2018 majority acquisition of PTFI (Rio Tinto 40% for $3.85B); regulator/owner accountability-blur argument (FM-07/09),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-31,Rio Tinto,Anglo-Australian mining corporation,Sold 40% PTFI JV share 2018; legacy Panguna/Bougainville crisis (FM-07; OT-08),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-32,PT Smelting,Indonesian JV (Freeport-linked),Subject of ongoing US DOJ FCPA investigation as of late 2026 (FM-12),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-33,Amungme and Kamoro peoples,Indigenous peoples,Ancestral lands of Grasberg; tailings-affected downstream communities (FM-05/06),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-34,Thales (incl. Thales Belgium),French defense electronics,"FZ68 rocket wreckage at Banti (2020 raids); Force Shield; Star Shield/GroundMaster radars; 2022 PT Len deal; PNG TopSky-ATC w/ NiuSky Pacific (FR series)",,USER-REPORTED/UNVERIFIED - no captured source yet
+A-35,Airbus,European aerospace,Helicopters identified by conflict monitors in West Papua village attacks (FR-05),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-36,Dassault Aviation; Nexter Munitions; Naval Group,French defense primes,"$8.1B Rafale package (Feb 2022); Nexter-Pindad munitions; Naval Group-PT PAL submarine R&D (FR-06..08)",,USER-REPORTED/UNVERIFIED - no captured source yet
+A-37,TotalEnergies,French energy major,Leader of ~$14B Papua LNG (PNG theater); Sept 2026 operatorship transfer to ExxonMobil keeping 20% + 1.5Mt/y offtake (FR-11/12),,USER-REPORTED/UNVERIFIED - PNG theater
+A-38,ExxonMobil,US energy major,Receiving Papua LNG operatorship Sept 2026 (FR-12),,USER-REPORTED/UNVERIFIED - PNG theater
+A-39,NiuSky Pacific,PNG state-owned aviation partner,Thales TopSky-ATC partnership managing PNG airspace surveillance (~50k flights/yr) (FR-10),,USER-REPORTED/UNVERIFIED - PNG theater
+A-40,PT Len Industri; PT Pindad; PT PAL,Indonesian state/defense firms,Counterparties to Thales/Nexter/Naval Group agreements (FR-04/07/08),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-41,Elbit Systems (incl. Elbit Systems Australia; Cardom Mekatronik; Ares-Brazil),Israeli defense contractors,UT30MK2/T2000 (w/ EOS AU)/mortar-system allegations re TNI supply (IL-01..04) [A],,USER-REPORTED/UNVERIFIED - allegations via rights groups/divestment campaigns
+A-42,EOS (Australia),Defense electronics,T2000 turret co-development with Elbit Systems Australia for Pandur vehicles (IL-03),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-43,Israel Weapon Industries (IWI),Israeli small-arms manufacturer,Uzi/Galil Galatz exports; photographed with Kopassus/Kostrad/Kopaska (IL-05/06),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-44,Kopassus; Kostrad; Kopaska,Indonesian elite/special units,Reported recipients/deployers of IWI weapons to West Papua (IL-06),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-45,Wintego,Israeli-founded surveillance firm,Helios spyware shipments to Polri via Singaporean intermediaries (Amnesty Security Lab 2024) (IL-08),,USER-REPORTED/UNVERIFIED - report not yet captured
+A-46,Intellexa (Israeli-linked),Spyware vendor,Predator infrastructure in Indonesia 2022-late 2023; ewestpapua[.]org (defanged) decoy domains mimicking Papuan media (IL-09/10),,USER-REPORTED/UNVERIFIED - report not yet captured; domain stays defanged
+A-47,Rosoboronexport; Rostec,Russian state arms exporter/holding,Major SE Asia supplier; Rostec-Thales Optronics technical partnership (RU-01),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-48,Kazan Helicopters,Russian manufacturer,Mi-17-B5 assault/transport helicopters delivered to Indonesia; Oksibil crash Dec 2019-Feb 2020 recovery (RU-02/03),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-49,BP,UK energy major,Tangguh LNG: displacement/mangrove damage/>1.5B t CO2 lifecycle (Queen Mary Univ. London report Sept 2025) (OT-01/02),,USER-REPORTED/UNVERIFIED - report not yet captured
+A-50,Government of the United Kingdom,UK government,Arms exports (fighter jets; APCs) and military training linked to Indonesian security forces per same report (OT-03),,USER-REPORTED/UNVERIFIED - report not yet captured
+A-51,Krusik (Draganj MMV Krusik),Serbian state arms company,81mm mortar shells on eight Kiwirok villages Oct 2021 (OT-04),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-52,Government of Germany; Belgium; Switzerland; Serbia,Exporting states,Leopard tanks (DE); M113 + Thales BE rockets (BE); small arms (CH); Krusik mortars (RS) (OT-04/06),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-53,Netherlands,Former colonial power,1824 claim; 1962 handover legacy in dispute framing (CTX-02; OT-07),,USER-REPORTED/UNVERIFIED - no captured source yet
+A-54,Peter O'Neill,Former PNG Prime Minister,2020 arrest over alleged parliamentary bypass to buy Israeli generators; acquitted 2021 (IL-13) [A],,USER-REPORTED/UNVERIFIED - PNG theater; ended in acquittal
+A-55,Government of Papua New Guinea,Independent state (Port Moresby),Jerusalem embassy Sept 2023; Dec 2023 UNGA Gaza-ceasefire vote; Bougainville relations (IL-11/12; OT-08/09),,USER-REPORTED/UNVERIFIED - PNG theater
+A-56,Toraja migrant community (and Maluku/Java/West Sumatra migrant groups),Migrant communities,Primary victim group in Dec 2026 riot toll; repatriation origins/destinations (CAS-04/12),,USER-REPORTED/UNVERIFIED - victim data; public identifiers only
+A-57,Queen Mary University of London,UK academic institution,Sept 2025 Tangguh LNG report (displacement; mangroves; emissions; UK arms/training) (OT-01..03),,USER-REPORTED/UNVERIFIED - report not yet captured
