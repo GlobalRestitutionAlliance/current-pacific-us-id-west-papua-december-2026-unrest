@@ -1,6 +1,6 @@
 # Actor Register — Other European & Foreign Complicity ("Etc.")
 
-> **Repo split (owner directive 2026-12-18):** OT claims distribute across multiple dedicated per-nation repos (UK → `current-pacific-gb-…`; Serbia → `current-pacific-rs-…`; Germany/Belgium/Switzerland → per owner decision, separate or grouped). Claim IDs OT-01..10 are stable across the split. PNG-theater items (OT-08..10, Bougainville/Panguna/Ok Tedi/Porgera) are slated for a PNG-theater home (cross-reference to legacy Track-A repo `pacific-us-pg-papua-new-guinea-master-litigation` pending owner decision). Until then this file remains in the US repo as cross-theater context (see root `GOVERNANCE.md` § split rules).
+> **Repo split (owner directive 2026-12-18):** UK/Serbia/DE/BE/CH portions migrated 2026-12-18 to dedicated sibling repos (pointer blocks below). Remaining in this repo: OT-07 (Dutch colonial legacy) and PNG-theater items OT-08..10 (Bougainville/Panguna; Ok Tedi; Porgera) - **home pending owner decision** (no AU/GB key in the approved per-nation set; options: dedicated PNG-theater repo or Track-A cross-reference to `pacific-us-pg-papua-new-guinea-master-litigation`). Claim IDs are stable across the split.
 
 West Papua's militarization and resource extraction involve a broader web of European and
 Western actors (per source material). Also includes PNG's own post-colonial extractive
@@ -13,33 +13,25 @@ contradicted · `[A]` allegation. See root `README.md`.
 
 ## United Kingdom (BP & military support)
 
-- **OT-01** `[U]` A **September 2025 Queen Mary University of London report** detailed how
-  **BP's Tangguh LNG** mega-project in West Papua has **displaced local Indigenous villages**
-  and **damaged mangrove ecosystems**.
-- **OT-02** `[U]` The same report projects Tangguh LNG will generate **more than 1.5 billion
-  tonnes of carbon emissions** over its lifecycle.
-- **OT-03** `[U]` The report also documented **British government arms exports** (including
-  fighter jets and armored personnel carriers) and **military training** linked to Indonesian
-  security forces.
+> **MIGRATED (2026-12-18):** OT-01..03 -> `
+current-pacific-gb-id-west-papua-bp-tangguh-arms
+/00_Master_Knowledge_Base/actors/gb_tangguh_arms.md`. Registry rows A-49/A-50/A-57 and pipeline row SRC-016 migrated with it.
 
 ## Serbia (Krušik mortars)
 
-- **OT-04** `[U]` Investigators and human rights groups documented that **81mm mortar shells
-  manufactured by Serbian state arms company Krušik** were dropped from Indonesian
-  helicopters and drones onto **eight villages in West Papua's Kiwirok District** in
-  **October 2021**.
-- **OT-05** `[U]` The attacks sparked international demands for Jakarta to explain why its
-  intelligence agency (**BIN**) and military used imported offensive mortars against
-  populated highland areas.
+> **MIGRATED (2026-12-18):** OT-04..05 -> `
+current-pacific-rs-id-west-papua-krusik-mortars
+/00_Master_Knowledge_Base/actors/rs_krusik_mortars.md`. Registry row A-51 and pipeline row SRC-025 migrated with it.
 
 ## Germany, Belgium & Switzerland
 
-- **OT-06** `[U]` Academic reviews of Western complicity in West Papua (including 2025–2026
-  legal analyses) cite:
-  - **Germany** — Leopard battle tanks supplied to Indonesia;
-  - **Belgium** — M113 armored vehicles and Thales Belgium rockets;
-  - **Switzerland** — small arms (assault rifles, submachine guns, pistols) used by
-    Indonesian forces.
+> **MIGRATED (2026-12-18):** OT-06 split per-nation: Germany -> `
+current-pacific-de-id-west-papua-leopard-tanks
+` (A-52); Belgium -> `
+current-pacific-be-id-west-papua-m113-rockets
+` (A-58, new ID); Switzerland -> `
+current-pacific-ch-id-west-papua-small-arms
+` (A-59, new ID). The generic-source scope caution travels with each register.
 
 ## Dutch legacy
 
@@ -49,6 +41,8 @@ contradicted · `[A]` allegation. See root `README.md`.
 ---
 
 ## PNG-internal extractive conflicts (distinct theater — independent Papua New Guinea)
+
+> **Home pending owner decision (2026-12-18):** these PNG-theater claims remain in the US repo until the owner selects a home (dedicated PNG repo vs. Track-A cross-reference). They must never be conflated with West Papua items.
 
 While distinct from Indonesian military occupation in West Papua, independent PNG has
 endured its own severe post-colonial extractive crises:
@@ -64,7 +58,5 @@ endured its own severe post-colonial extractive crises:
 
 | Claim | Evidence (EX-###) | Notes |
 | --- | --- | --- |
-| OT-01/02/03 | — | Queen Mary Univ. of London report (Sept 2025) |
-| OT-04/05 | — | Kiwirok investigation reporting (Oct 2021 onward) |
-| OT-06 | — | 2025–2026 legal/academic analyses |
+| OT-01..06 | — | MIGRATED to GB/RS/DE/BE/CH sibling repos (see pointer blocks above) |
 | OT-08/09 | — | Bougainville declarations Dec 2026 |

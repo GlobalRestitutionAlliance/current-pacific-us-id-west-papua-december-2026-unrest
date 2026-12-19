@@ -119,61 +119,27 @@ Legend: `[U]` unverified-as-provided · `[P]` partial · `[V]` verified · `[C]`
 
 ## actors/france_thales.md
 
-| ID | Claim (short) | Status |
-| --- | --- | --- |
-| FR-01 | Thales FZ68 wreckage identified at Banti after Mar 18–20 2020 raids | U |
-| FR-02 | 20 Force Shield launchers delivered 2016 | U |
-| FR-03 | Star Shield + GroundMaster radars to Indonesian Air Force | U |
-| FR-04 | 2022 PT Len Industri co-development deal | U |
-| FR-05 | Airbus helicopters identified in village attacks | U |
-| FR-06 | Feb 2022 package incl. $8.1B Rafale deal | U |
-| FR-07 | Nexter–Pindad munitions partnership | U |
-| FR-08 | Naval Group–PT PAL submarine R&D agreement | U |
-| FR-09 | Rubber/commodity offsets for weapons | U |
-| FR-10 | Thales–NiuSky Pacific TopSky-ATC (~50,000 flights/yr) — **PNG theater** | U |
-| FR-11 | TotalEnergies-led ~$14B Papua LNG — **PNG theater** | U |
-| FR-12 | Sept 2026: operatorship to ExxonMobil; TotalEnergies keeps 20% + 1.5 Mt/y offtake | U |
-| FR-13 | New Caledonia (Eramet/SLN, Kanak) solidarity intersection | U |
+> **MIGRATED (2026-12-18):** FR-01..13 -> `
+current-pacific-fr-id-west-papua-thales-arms-transfers
+/00_Master_Knowledge_Base/actors/france_thales.md`. Registry rows A-34..A-37, A-39, A-40 and pipeline rows SRC-017/018/019 migrated with it. IDs stable.
 
-## actors/ISRAEL.md
+## actors/israel.md
 
-| ID | Claim (short) | Status |
-| --- | --- | --- |
-| IL-01 | Alleged Elbit supply to TNI-AD; Future Fund exclusion | A |
-| IL-02 | UT30MK2 unmanned turret transfers | U |
-| IL-03 | T2000 turret (Elbit AU + EOS) on Pandur vehicles | U |
-| IL-04 | Cardom Mekatronik mortars via Ares (Brazil) to TNI mechanized battalions | U |
-| IL-05 | IWI Uzi + Galil Galatz exports to Indonesia | U |
-| IL-06 | Photographed with Kopassus/Kostrad/Kopaska (West Papua deployers) | U |
-| IL-07 | Amnesty Security Lab "A Web of Surveillance" (May 2024) | U |
-| IL-08 | Wintego Helios shipments via Singapore intermediaries to Polri | U |
-| IL-09 | Intellexa Predator infrastructure in Indonesia 2022–late 2023 | U |
-| IL-10 | `ewestpapua[.]org` decoy domains mimicking Papuan media (Mar 2022) | U |
-| IL-11 | PNG embassy in Jerusalem opened Sept 2023 — **PNG theater** | U |
-| IL-12 | PNG vote against Dec 2023 UNGA Gaza ceasefire resolution — **PNG theater** | U |
-| IL-13 | O'Neill generator-purchase arrest (2020) / acquittal (2021) — **PNG theater** | A |
+> **MIGRATED (2026-12-18):** IL-01..13 -> `
+current-pacific-il-id-west-papua-surveillance-arms-supply
+/00_Master_Knowledge_Base/actors/israel.md`. Registry rows A-41..A-46, A-54 and pipeline rows SRC-015/027 migrated with it. IDs stable.
 
-## actors/RUSSIA.md
+## actors/russia.md
 
-| ID | Claim (short) | Status |
-| --- | --- | --- |
-| RU-01 | Rosoboronexport/Rostec SE Asia supply; Rostec–Thales Optronics ties | U |
-| RU-02 | Kazan Helicopters Mi-17-B5 deliveries to Indonesia | U |
-| RU-03 | Oksibil Mi-17 crash: 12 killed; bodies recovered Feb 2020 | U |
-| RU-04 | TPNPB claim: weapons seized from wreckage | A |
-| RU-05 | Apr 2025 reports: Moscow sought Biak airbase access (1,300 km from Darwin) | U |
-| RU-06 | Biak basing reports vs. Indonesian official denial — contested | C |
+> **MIGRATED (2026-12-18):** RU-01..06 -> `
+current-pacific-ru-id-west-papua-arms-exports-biak
+/00_Master_Knowledge_Base/actors/russia.md`. Registry rows A-47, A-48 and pipeline rows SRC-023/024 migrated with it. IDs stable.
 
 ## actors/other_actors.md
 
 | ID | Claim (short) | Status |
 | --- | --- | --- |
-| OT-01 | Queen Mary report (Sept 2025): Tangguh displacement + mangrove damage | U |
-| OT-02 | Tangguh lifecycle emissions >1.5B tonnes CO2 | U |
-| OT-03 | UK arms exports + training linked to Indonesian forces | U |
-| OT-04 | Krušik 81mm mortars on 8 Kiwirok villages, Oct 2021 | U |
-| OT-05 | International demands re: BIN/military use of offensive mortars | U |
-| OT-06 | Germany (Leopard), Belgium (M113, Thales BE rockets), Switzerland (small arms) | U |
+| OT-01..03 | UK: Tangguh/BP + UK arms/training - **MIGRATED** to `current-pacific-gb-id-west-papua-bp-tangguh-arms` | U | | OT-04..05 | Serbia: Krusik/Kiwirok - **MIGRATED** to `current-pacific-rs-id-west-papua-krusik-mortars` | U | | OT-06 | DE/BE/CH hardware - **MIGRATED** (DE/BE/CH sibling repos; see `actors/other_actors.md` pointer blocks) | U |
 | OT-07 | Dutch colonial handover legacy | U |
 | OT-08 | Panguna/Bougainville: Rio Tinto, river pollution, decade-long civil war — **PNG theater** | U |
 | OT-09 | Dec 2026: Bougainville independence "non-negotiable" — **PNG theater** | U |
