@@ -1,5 +1,7 @@
 # Actor Register — France ("Tallis" / Thales, Airbus, Dassault, Nexter, TotalEnergies)
 
+> **Repo split (owner directive 2026-12-18):** this register is slated to migrate to a dedicated French foundation repo (`current-pacific-fr-id-west-papua-<event>`). Claim IDs FR-01..13 are stable across the migration; PNG-theater items (FR-10..13) migrate with it and keep their PNG labels. Until then this file remains in the US repo as cross-theater context (see root `GOVERNANCE.md` § split rules).
+
 **Note on name:** "Tallis" is a phonetic rendering of **Thales**.
 **Theaters:** Two — (1) Indonesian-administered **West Papua** (weapons/hardware tied to
 military operations); (2) **Papua New Guinea** (civil aviation, LNG). Kept strictly separate

@@ -5,6 +5,12 @@ This repository belongs to the **current-events track (Track B)** of the Global 
 
 **Theater isolation (repo-specific hard rule):** Indonesian-administered West Papua and the independent State of Papua New Guinea are distinct jurisdictions. Actor registers separate the two theaters explicitly; no citation, filing, or summary may conflate them. The legacy historical repo `pacific-us-pg-papua-new-guinea-master-litigation` belongs to Track A and is out of scope here.
 
+## Offending-Nation & Per-Nation Repo Split (owner directive 2026-12-18)
+- This repo's offending-nation slot is `US`: the main culprit is **Freeport-McMoRan** (US corporate actor; PTFI/Grasberg). The December 2026 unrest chronology and response documents remain in this repo as the anchoring current event.
+- Other offending nations documented in the dossier (France, Israel, Russia, UK, Serbia, Germany, Belgium, Switzerland) each receive a dedicated foundation repo under naming contract v1 (`current-pacific-<ISO2>-id-west-papua-<event>`; PNG-theater items are labeled within those repos per the theater-isolation rule).
+- **Claim-ID stability:** IDs (CTX/TL/CAS/SEC/INT/FM/FR/IL/RU/OT series) are never reused or renumbered across the split. When a per-nation repo is created: its `actors/*.md` register migrates there; `claim_register.md` in this repo keeps pointer rows (ID → new repo path); both repos' `VERIFICATION_KEYS/sha256_manifest.txt` are regenerated; pipeline rows for that nation's sources move with it (event_id stays `WP-DEC2026` for unrest-anchored sources; nation-specific background sources keep their own rows).
+- Until migration, the non-US registers in this repo remain the authoritative cross-theater context. Every downstream use inherits this repo's theater-isolation, allegation-discipline, defang, and victim-privacy rules.
+
 ## Custodial Roles (adapted from GRA Maintainer Council)
 - **Evidence Custodian:** `03_Evidentiary_Exhibits/` - captures, CITATION_INDEX, Immutable_Ledger, hash integrity.
 - **Knowledge Custodian:** `00_Master_Knowledge_Base/` - dossier/chronology/vector/actors; every fact citation-backed or explicitly labeled *user-reported/unverified*.

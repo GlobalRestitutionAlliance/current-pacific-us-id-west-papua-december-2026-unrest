@@ -1,5 +1,7 @@
 # Actor Register — Israel (Defense Contractors, Spyware Networks & Diplomacy)
 
+> **Repo split (owner directive 2026-12-18):** this register is slated to migrate to a dedicated Israeli foundation repo (`current-pacific-il-id-west-papua-<event>`). Claim IDs IL-01..13 are stable across the migration; PNG-theater items (IL-11..13) migrate with it and keep their PNG labels. Until then this file remains in the US repo as cross-theater context (see root `GOVERNANCE.md` § split rules).
+
 **Context:** Indonesia and Israel have **no formal diplomatic relations**; Israeli defense
 and surveillance technology reaches Indonesian forces through subsidiaries, third-party
 brokers, and dual-use channels (per source material).

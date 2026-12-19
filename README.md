@@ -1,8 +1,10 @@
-# current-pacific-id-id-west-papua-december-2026-unrest
+# current-pacific-us-id-west-papua-december-2026-unrest
 
-**Track:** `Current` (Track B) - **Continent:** `pacific` - **Offending nation:** `ID` - **Location:** `ID-West-Papua` (Indonesian-administered West Papua and highland Papua provinces; trigger event Kendari, Southeast Sulawesi) - **Event:** December 2026 communal/political unrest wave + foreign corporate/military actor dossier, island of New Guinea
+**Track:** `Current` (Track B) - **Continent:** `pacific` - **Offending nation:** `US` - **Location:** `ID-West-Papua` (Indonesian-administered West Papua and highland Papua provinces; trigger event Kendari, Southeast Sulawesi) - **Event:** December 2026 communal/political unrest wave + foreign corporate/military actor dossier, island of New Guinea
 
 This repository is a **foundation repo for the GRA current-events track** - the structural twin of `current-north-america-us-ia-middletown-lead-azide-detonation`, adapted for a contemporary conflict / human-rights / corporate-accountability file. Naming contract v1 (`<track>-<continent>-<offending-nation>-<location>-<event>`, lowercase kebab-case): see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
+
+**Offending nation:** `US` - per owner directive 2026-12-18, the main culprit documented in this repo is **Freeport-McMoRan** (US corporate actor; PT Freeport Indonesia / Grasberg complex; `00_Master_Knowledge_Base/actors/freeport_mcmoran.md`). Other offending nations documented in this dossier (France, Israel, Russia, United Kingdom, Serbia, Germany, Belgium, Switzerland) each receive their own dedicated per-nation foundation repo under the same naming contract; their registers (`actors/france_thales.md`, `actors/israel.md`, `actors/russia.md`, `actors/other_actors.md`) remain here as cross-theater context until migrated. Split rules: `GOVERNANCE.md` § "Offending-Nation & Per-Nation Repo Split". Claim IDs are stable across the split.
 
 ## Event (as documented by user-provided material - ZERO captured artifacts yet)
 

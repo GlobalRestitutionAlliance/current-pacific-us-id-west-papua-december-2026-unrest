@@ -1,5 +1,7 @@
 # Actor Register — Other European & Foreign Complicity ("Etc.")
 
+> **Repo split (owner directive 2026-12-18):** OT claims distribute across multiple dedicated per-nation repos (UK → `current-pacific-gb-…`; Serbia → `current-pacific-rs-…`; Germany/Belgium/Switzerland → per owner decision, separate or grouped). Claim IDs OT-01..10 are stable across the split. PNG-theater items (OT-08..10, Bougainville/Panguna/Ok Tedi/Porgera) are slated for a PNG-theater home (cross-reference to legacy Track-A repo `pacific-us-pg-papua-new-guinea-master-litigation` pending owner decision). Until then this file remains in the US repo as cross-theater context (see root `GOVERNANCE.md` § split rules).
+
 West Papua's militarization and resource extraction involve a broader web of European and
 Western actors (per source material). Also includes PNG's own post-colonial extractive
 conflicts, kept in a clearly separated section.

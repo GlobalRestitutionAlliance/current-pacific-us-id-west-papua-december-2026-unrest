@@ -1,5 +1,7 @@
 # Actor Register — Russia (Arms Exports & Pacific Strategic Ambitions)
 
+> **Repo split (owner directive 2026-12-18):** this register is slated to migrate to a dedicated Russian foundation repo (`current-pacific-ru-id-west-papua-<event>`). Claim IDs RU-01..06 are stable across the migration. Until then this file remains in the US repo as cross-theater context (see root `GOVERNANCE.md` § split rules).
+
 **Theater:** Indonesian-administered West Papua / Indonesia-wide (arms supply), plus recent
 geopolitical moves toward the Pacific. No direct Russian corporate footprint in PNG noted in
 source material.
