@@ -120,26 +120,26 @@ Legend: `[U]` unverified-as-provided · `[P]` partial · `[V]` verified · `[C]`
 ## actors/france_thales.md
 
 > **MIGRATED (2026-12-18):** FR-01..13 -> `
-moana-melanesia-fr-id-west-papua-thales-arms-transfers-master-litigation
+pacific-fr-west-papua-thales-arms-transfers-master-litigation
 /00_Master_Knowledge_Base/actors/france_thales.md`. Registry rows A-34..A-37, A-39, A-40 and pipeline rows SRC-017/018/019 migrated with it. IDs stable.
 
 ## actors/israel.md
 
 > **MIGRATED (2026-12-18):** IL-01..13 -> `
-moana-melanesia-il-id-west-papua-surveillance-arms-supply-master-litigation
+pacific-il-west-papua-surveillance-arms-supply-master-litigation
 /00_Master_Knowledge_Base/actors/israel.md`. Registry rows A-41..A-46, A-54 and pipeline rows SRC-015/027 migrated with it. IDs stable.
 
 ## actors/russia.md
 
 > **MIGRATED (2026-12-18):** RU-01..06 -> `
-moana-melanesia-ru-id-west-papua-arms-exports-biak-master-litigation
+pacific-ru-west-papua-arms-exports-biak-master-litigation
 /00_Master_Knowledge_Base/actors/russia.md`. Registry rows A-47, A-48 and pipeline rows SRC-023/024 migrated with it. IDs stable.
 
 ## actors/other_actors.md
 
 | ID | Claim (short) | Status |
 | --- | --- | --- |
-| OT-01..03 | UK: Tangguh/BP + UK arms/training - **MIGRATED** to `moana-melanesia-gb-id-west-papua-bp-tangguh-arms-master-litigation` | U | | OT-04..05 | Serbia: Krusik/Kiwirok - **MIGRATED** to `moana-melanesia-rs-id-west-papua-krusik-mortars-master-litigation` | U | | OT-06 | DE/BE/CH hardware - **MIGRATED** (DE/BE/CH sibling repos; see `actors/other_actors.md` pointer blocks) | U |
+| OT-01..03 | UK: Tangguh/BP + UK arms/training - **MIGRATED** to `pacific-gb-west-papua-bp-tangguh-arms-master-litigation` | U | | OT-04..05 | Serbia: Krusik/Kiwirok - **MIGRATED** to `pacific-rs-west-papua-krusik-mortars-master-litigation` | U | | OT-06 | DE/BE/CH hardware - **MIGRATED** (DE/BE/CH sibling repos; see `actors/other_actors.md` pointer blocks) | U |
 | OT-07 | Dutch colonial handover legacy | U |
 | OT-08 | Panguna/Bougainville: Rio Tinto, river pollution, decade-long civil war — **Bougainville theater, distinct polity (not PNG)** | U |
 | OT-09 | Dec 2026: Bougainville independence "non-negotiable" — **Bougainville theater, distinct polity (not PNG)** | U |

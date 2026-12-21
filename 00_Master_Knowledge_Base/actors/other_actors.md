@@ -14,23 +14,23 @@ contradicted · `[A]` allegation. See root `README.md`.
 ## United Kingdom (BP & military support)
 
 > **MIGRATED (2026-12-18):** OT-01..03 -> `
-moana-melanesia-gb-id-west-papua-bp-tangguh-arms-master-litigation
+pacific-gb-west-papua-bp-tangguh-arms-master-litigation
 /00_Master_Knowledge_Base/actors/gb_tangguh_arms.md`. Registry rows A-49/A-50/A-57 and pipeline row SRC-016 migrated with it.
 
 ## Serbia (Krušik mortars)
 
 > **MIGRATED (2026-12-18):** OT-04..05 -> `
-moana-melanesia-rs-id-west-papua-krusik-mortars-master-litigation
+pacific-rs-west-papua-krusik-mortars-master-litigation
 /00_Master_Knowledge_Base/actors/rs_krusik_mortars.md`. Registry row A-51 and pipeline row SRC-025 migrated with it.
 
 ## Germany, Belgium & Switzerland
 
 > **MIGRATED (2026-12-18):** OT-06 split per-nation: Germany -> `
-moana-melanesia-de-id-west-papua-leopard-tanks-master-litigation
+pacific-de-west-papua-leopard-tanks-master-litigation
 ` (A-52); Belgium -> `
-moana-melanesia-be-id-west-papua-m113-rockets-master-litigation
+pacific-be-west-papua-m113-rockets-master-litigation
 ` (A-58, new ID); Switzerland -> `
-moana-melanesia-ch-id-west-papua-small-arms-master-litigation
+pacific-ch-west-papua-small-arms-master-litigation
 ` (A-59, new ID). The generic-source scope caution travels with each register.
 
 ## Dutch legacy
