@@ -1,7 +1,7 @@
 # EXECUTIVE SUMMARY DOSSIER - West Papua December 2026 Unrest & Foreign Actor Dossier
 
 **Track:** Current events (Track B) - separate from historical/reparations track.
-**Repo:** `current-pacific-us-id-west-papua-december-2026-unrest` (Global Restitution Alliance).
+**Repo:** `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` (Global Restitution Alliance).
 **Status of this dossier:** `PENDING_LEGAL_REVIEW` - SCAFFOLD. **Zero captures to date.** Nothing herein is `VERIFIED`; every fact is *user-reported/unverified* (claim tag `[U]`) or an *allegation by a named party* (`[A]`), indexed in `claim_register.md` (118 claim IDs). No fact rests on a captured source; the capture queue is `pipeline/current_events_west_papua_2026.csv` (38 rows: 21 core + 17 contributed December 2026 leads). Contributed secondary research (`contributed_research/`, incl. Jakarta UN-office protest transcripts 8/13 Dec 2026) is incorporated as LEADS ONLY — nothing captured, hashed, or verified; `suggested_corrections.md` therein targets the historical-track repo's files.
 
 ---

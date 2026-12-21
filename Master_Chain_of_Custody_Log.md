@@ -1,6 +1,6 @@
 # MASTER CHAIN OF CUSTODY LOG - West Papua December 2026 Unrest (Current-Events Track)
 
-**Repo:** `current-pacific-us-id-west-papua-december-2026-unrest`
+**Repo:** `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation`
 **Log generated:** 2026-12-18 (UTC)
 **Classification:** PUBLIC RECORD EVIDENCE - PENDING LEGAL REVIEW
 
