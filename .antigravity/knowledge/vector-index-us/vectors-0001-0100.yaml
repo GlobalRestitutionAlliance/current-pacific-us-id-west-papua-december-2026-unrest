@@ -1,0 +1,1008 @@
+vector_index:
+  scope: "United States conduct in West Papua (ID-West Papua)"
+  total_vectors: 100
+  index_total: 280
+  catalog_items: 14
+  evidence_families: 20
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "US-VEC-0001"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0002"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Australian archives"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0003"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Corporate filings and annual reports (SEC 10-K)"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0004"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0005"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0006"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0007"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0008"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0009"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0010"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0011"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0012"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0013"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0014"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0015"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "UN documents"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0016"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0017"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0018"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "US congressional records"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0019"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "US court records and DOJ filings"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0020"
+    item_id: "US-ITEM-0001"
+    period: "1945-1962"
+    subject: "West Papua"
+    category: "Diplomatic pressure"
+    event: "1945-1962 - US Cold War policy prioritizes Indonesia's territorial unity over Papuan self-determination; Washington pressures the Netherlands to negotiate the transfer of Netherlands New Guinea."
+    evidence_family: "US State Department diplomatic cables"
+    source_anchor: "https://history.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0021"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0022"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Australian archives"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0023"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Corporate filings and annual reports (SEC 10-K)"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0024"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0025"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0026"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0027"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0028"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0029"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0030"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0031"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0032"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0033"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0034"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0035"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "UN documents"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0036"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0037"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0038"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "US congressional records"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0039"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "US court records and DOJ filings"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0040"
+    item_id: "US-ITEM-0002"
+    period: "1962"
+    subject: "West Papua"
+    category: "Diplomatic mediation"
+    event: "1962 - The Kennedy administration mediates the New York Agreement (signed 15 August 1962), passing West New Guinea to Indonesia through a short UN administration (UNTEA); no Papuan party signs or is represented."
+    evidence_family: "US State Department diplomatic cables"
+    source_anchor: "https://digitallibrary.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0041"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0042"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Australian archives"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0043"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Corporate filings and annual reports (SEC 10-K)"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0044"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0045"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0046"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0047"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0048"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0049"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0050"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Missionary and church records"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0051"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0052"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0053"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0054"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0055"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "UN documents"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0056"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0057"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "UN treaty collection"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0058"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "US congressional records"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0059"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "US court records and DOJ filings"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0060"
+    item_id: "US-ITEM-0003"
+    period: "1963-1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence"
+    event: "1963-1969 - US embassy reporting records Indonesian control measures ahead of the 1969 Act of Free Choice without public comment; the stated US priority remains relations with Jakarta."
+    evidence_family: "US State Department diplomatic cables"
+    source_anchor: "http://www.geocities.ws/elshamnewsservice2002/Sejarah_Papua_Classified_U.S_Documents_Reveal.htm"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0061"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0062"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Australian archives"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0063"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Corporate filings and annual reports (SEC 10-K)"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0064"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0065"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0066"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0067"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0068"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0069"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0070"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0071"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0072"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0073"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0074"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0075"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "UN documents"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0076"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0077"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0078"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "US congressional records"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0079"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "US court records and DOJ filings"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0080"
+    item_id: "US-ITEM-0004"
+    period: "1969"
+    subject: "West Papua"
+    category: "Diplomatic acquiescence (Act of Free Choice)"
+    event: "1969 - The Act of Free Choice (14 July - 2 August 1969) is conducted by about 1,025 selected electors under Indonesian supervision; the UN 'takes note' of the result and the US supports seating Indonesian sovereignty."
+    evidence_family: "US State Department diplomatic cables"
+    source_anchor: "https://digitallibrary.un.org/record/1485492"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0081"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0082"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Australian archives"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0083"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Corporate filings and annual reports (SEC 10-K)"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0084"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0085"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0086"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0087"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0088"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0089"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0090"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Missionary and church records"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0091"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0092"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0093"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0094"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0095"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "UN documents"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0096"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0097"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "UN treaty collection"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0098"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "US congressional records"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0099"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "US court records and DOJ filings"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "US-VEC-0100"
+    item_id: "US-ITEM-0005"
+    period: "1967"
+    subject: "West Papua"
+    category: "Corporate extraction (contract-first)"
+    event: "1967 - Freeport Sulphur signs its Contract of Work in April 1967 under Suharto's new foreign-investment regime - before any Papuan consultation (compilation section 4: 'The mining contract came first')."
+    evidence_family: "US State Department diplomatic cables"
+    source_anchor: "00_Master_Knowledge_Base/contributed_research/west_papua_research_compilation_2026-12.md#sec-4"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
